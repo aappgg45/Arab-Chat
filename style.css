@@ -1,0 +1,27 @@
+.container {
+	width: 80%;
+	margin: 40px auto;
+	text-align: center;
+}
+
+#message {
+	width: 70%;
+	height: 30px;
+	font-size: 18px;
+	padding: 10px;
+}
+
+#send {
+	width: 20%;
+	height: 30px;
+	font-size: 18px;
+	background-color: #4CAF50;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+}
+
+#response {
+	margin-top: 20px;
+	font-size: 18px;
+}
